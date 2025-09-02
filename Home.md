@@ -5,8 +5,8 @@ Why? Because most of the time, solar energy is not used at the time when it is g
 
 So how does this work. The software can request data from a smart meter (p1 meter), nowadays every household has one installed. The meter reports an excess of say 200W. Now the program drives the AC Power Controller just enough open that 200W flows into the HWC. The result is that nothing is delivered to the grid.
 
-This only works well if we have a hwc that is large enough to store all theoretical excess energy. Some calculations:
-
-Lets assume the cold water temperature is 15 degrees C.<br>  
+This only works well if we have a hwc that is large enough to store all theoretical excess energy. And that it is small enough for your household to consume the hotwater.
+Some calculations:
+Lets assume the cold water temperature in our house is 15 degrees C.<br>  
 If we have a hwc of 80 liters and warm it to 60 degrees celcius this costs 4.2kW.  120 ltr = 6.3kW
-This means that when you overproduce 4 kw you can do this with a 80 liter hwc.   
+This means that when you overproduce 4 kw on a bright sunny day you can do this with a 80 liter hwc.   

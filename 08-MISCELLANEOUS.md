@@ -11,7 +11,7 @@ Please note the default value is 6.
 ## SOFTWARE UPDATE:
 The software on the ESP32-SOLAR DIVERTER can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'menu'</span> and <span class='kleur'>'fw update'</span>. At this page you can point to the softwareupdate.bin file and click 'update'.<br>
 If the binary has been uploaded, you have to reboot the ESP. Go back to the menu page and click reboot.<br>After the reboot it sometimes happens that the blue led is on, showing that it couldn't connect to wifi. If you reboot by pressing the reset button on the board, this is solved.
-Please note that this method only replaces the software on the ESP32, not on the zigbee module.
+
 
 ## command and requests via http:
 When you issue a link like ****http://ip_of_esp_solar diverter/get.Data, you get all data from the p1 meter in a json with the format: {"polled":"0","meterType":1,"timestamp":"notpolled","rm":0,"powerBalance":0,"power_l1":0,"power_l2":0,"power_l3":0,"cons_ch1":0,"cons_ch2":0,"load":0}<br>

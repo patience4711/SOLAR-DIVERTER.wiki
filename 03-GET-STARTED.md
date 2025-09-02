@@ -11,4 +11,7 @@ Follow the on-line instructions, when done your ESP-ECU is connected and you'l k
 ## settings
 For the timekeeping it is important to provide your geographical position (google) and fill this up in the page 'time config'. The offset to GMT is also needed, in Central Europe this is +60. When DST applies in your country, check that. Now click save. In the menu item 'settings' you should provide some data too, it is a.o. important that the electrical capacity of the load is entered correctly.
 ##data requests
-In the ui settings you should provide the address of the dongle in your P1 meter.  
+In the ui settings you should provide the address of the dongle in your P1 meter.
+## dimmer settings
+We have to define what load we are feeding. We can choose 1 heating element or 2. The element power is the power of each element. When you have f.i. 2 elements of 1000W you fill up 1000. 
+We can put the dimmer permanently off, normal dimming or permanently on. The nightly heating works independently of this setting.  

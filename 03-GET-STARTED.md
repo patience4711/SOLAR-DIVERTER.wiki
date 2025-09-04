@@ -1,3 +1,4 @@
+This involves the commissioning of the ESP32. 
 ## preparations
 You should have the hardware ready with software installed ([see hardware]()). <br>
 Now you can power up the ESP32. If your ESP32 already has wificredentials from a previous project you should wipe them first using the button. ([Look here]())
@@ -17,3 +18,11 @@ In the ui settings you should provide the address of the dongle in your P1 meter
 ## dimmer settings
 We have to define what load we are feeding. We can choose 1 heating element or 2. The element power is the power of each element. When you have f.i. 2 elements of 1000W you fill up 1000. 
 We can put the dimmer permanently off, normal dimming or permanently on. The nightly heating works independently of this setting.  
+## testing the polling
+If you filled up the api to your dongle and set autopolling, the power balance value (the difference betweeen delivery and consumption) should appear on the frontpage and on the oled if you have that. If not you can debug by
+- set autopoll off<br>
+- in your browser type http://ip_of_esp/api/v1/poll?debug<br>
+Likely the address of the dongle is wrong.
+## testing the hardware
+It is wise to test the working of the controller before you mount the device to your HWC. You can use an incandescent bulb, electric kettle or another resistive load for this purpose. No motor, transformer or other inductive loads!!
+Set the capacity and 1 heater. Now connect the bulb to channel 1 and see what's happening. When you set the "always on" option, the bulb should light-up.    

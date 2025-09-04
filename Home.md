@@ -1,6 +1,6 @@
-The principle of the solar diverter is an AC Power Controller (sort of dimmer) that can regulate the energy flow into a Hot Water Cylinder  (HWC). It can be used in such way that all excess power produced by our solar installation flows into the HWC.
+The principle of the solar diverter is an AC Power Controller (sort of dimmer) that can stepless regulate the energy flow into a Hot Water Cylinder  (HWC). It can be used in such way that all excess power produced by our solar installation flows into the HWC.
 
-Why? Because most of the time, solar energy is not used at the same time that it is generated. The result is that it is delivered to the grid. But what if the grid doesn't want it and charges you for this delivery? We can throttle our inverters but then the energy is lost. A better way to prevent the delivery is to store this energy for use when it is needed. We can use a solar battery but in this case, we convert the energy into heath and store it in a HWC. This system is in fact a cheap but very smart thermal solar battery. 
+Why? Because most of the time, solar energy is not used at the same time that it is generated. The result is that it is delivered to the grid. But what if the grid doesn't want it and charges you for this delivery? We can throttle our inverters but then the energy is lost. A better way to prevent the delivery is to store this energy for use when it is needed. We can buy a solar battery but a much cheaper alternative is to convert the energy into heath and store it in a HWC. This system is in fact a cheap but very smart thermal solar battery. 
 
 Compared with a home battery: home  battery cost per kW : 280 Euro, the HWC costst 95 / kW, 3 times cheaper.
 
@@ -15,6 +15,8 @@ Some calculations with a volume of 80 l, start 15 ∘𝐶 end 60 ∘𝐶:
 The energy in kW = V * C * delta T /3600 = 80 * 4.186 * 45 = 15069.6J / 3600 = 4.18kW
 
 If we have a hwc of 80 liters and warm it to 60 degrees celcius this costs 4.2kW.  120 ltr = 6.3kW
-This means that when you overproduce 4 kw on a bright sunny day you can do this with a 80 liter hwc. (cost / kW: 95 Euro)
-The HWC has the option to raise the temperature to 70 degrees, so the price per kW then is 80 Euro 
+This means that when you overproduce 4 kw on a bright sunny day you can do this with a 80 liter hwc. (kW/batterycpacity: 95 Euro)
+The HWC has the option to raise the temperature to 70 degrees, so the price per kW/batterycapacity then is 80 Euro 
+
+The cheapest 5kw battery on the market = 1300Euro, this is ( 253 Euro per kW battery capacity. 
    

@@ -7,7 +7,9 @@ If your device is powered the first time, the led lights up continuously. This m
 Now you'l get a form where you can fill-up your wifi credentials.<br>
 **admin password:** This password is needed to access the webinterface of the ESP32-ECU. (default 0000).<br> 
 **security level:** This value is used to set the security level. 7 will work in most cases.<br> 
+
 Follow the on-line instructions, when done your ESP-ECU is connected and you'l know its ip. The led flashes 3 times at reboot, this means that there is a wifi connection. Now the esp is starting the zigbee coordinator which is accompanied by short flashes of the led. Now connect your pc/laptop/smartphone back to your wifi. You can browse to the address of the ESP32-ECU.<br>
+
 ## settings
 For the timekeeping it is important to provide your geographical position (google) and fill this up in the page 'time config'. The offset to GMT is also needed, in Central Europe this is +60. When DST applies in your country, check that. Now click save. In the menu item 'settings' you should provide some data too, it is a.o. important that the electrical capacity of the load is entered correctly.
 ##data requests

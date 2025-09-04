@@ -16,6 +16,6 @@ If the binary has been uploaded, you have to reboot the ESP. Go back to the menu
 ## command and requests via http:
 When you issue a link like ****http://ip_of_esp_solar diverter/get.Data, you get all data from the p1 meter in a json with the format: {"polled":"0","meterType":1,"timestamp":"notpolled","rm":0,"powerBalance":0,"power_l1":0,"power_l2":0,"power_l3":0,"cons_ch1":0,"cons_ch2":0,"load":0}<br>
 The numeric values are float. 
-Another link like ****http://ip_of_esp_ecu/get.Power?inv=0**** will provide the production of a certain inverter.
+Another link like ****http://ip_of_esp_ecu/api/v1/poll**** will poll the p1 meter. If you add '?debug' like ****http://ip_of_esp_ecu/api/v1/poll?debug**** all debug info is piped into a file, and you get a link to view it. 
 
 **Pay attention:** Never use the debug option in production environment, this will most certainly cause crashes. When done with debugging it is always wise te reboot.

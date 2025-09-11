@@ -20,7 +20,8 @@ This is essentially not much more than an opto-coupler (H11AA1) and 2 resistors.
 
 ## Solid State Relay
 There are several types on the market that will do the job. Really high currents are possible. The types that already have a heatsink look the most attractive, cheaper than the thyristor module. They are realy simmple to use, see the schematic below<br>
-![diverter_2](https://github.com/user-attachments/assets/01e5f3c5-dfdf-42a4-99fc-1b46d9754596)
+
+![diverter_2](https://github.com/user-attachments/assets/1caaddc6-ea4e-4476-9cce-9e5184fcac0c)
 
 ## bottom line
 The most simple solution is a dual thyristor board, suitable if you have a hwc with 2 heating elements. When higher currents are needed, the SSR with heatsink is the simplest option.
